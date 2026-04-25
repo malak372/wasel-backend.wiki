@@ -50,7 +50,8 @@ Runs a consistent, moderate load over an extended period (**10 minutes**) to ide
 
 **Objective:** Ensure the system maintains a 200 OK status throughout persistent connections.
 
-![alt](url)
+<img width="1430" height="957" alt="Image" src="https://github.com/user-attachments/assets/453bffad-7dec-475f-ae7b-729ae0d074e6" />
+
 
 ---
 
