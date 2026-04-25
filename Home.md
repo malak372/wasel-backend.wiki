@@ -11,6 +11,7 @@ It allows users to report incidents, calculate routes, and receive alerts based 
 - PostgreSQL
 - Docker
 - External APIs (Weather / Maps)
+- graphql (Bouns)
 
 ## Architecture
 The system follows a layered architecture:
@@ -32,3 +33,6 @@ The system follows a layered architecture:
 - [API Endpoints](API)
 - [External APIs](External-APIs)
 - [Design Patterns](Design-Patterns)
+- [Bouns](Bouns)
+- [K6 Testing](K6 Testing)
+
