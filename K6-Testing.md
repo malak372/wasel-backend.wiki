@@ -33,7 +33,7 @@ Evaluates the server's ability to process a high volume of POST requests (report
 - 95% of requests must complete within **1000ms**.
 - Failure rate must be below **5%**.
 
-> **[INSERT IMAGE HERE: Screenshot of Write-Heavy Test Results]**
+<img width="1446" height="1003" alt="Image" src="https://github.com/user-attachments/assets/901bb8ad-3dd6-4806-9f21-ea583c19cb4e" />
 
 ---
 
