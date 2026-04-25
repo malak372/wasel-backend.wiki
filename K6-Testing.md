@@ -22,7 +22,7 @@ Focuses on high-frequency data retrieval. We ramped up to **50 concurrent users*
 - 95% of requests must complete within **500ms**.
 - Failure rate must be below **1%**.
 
-> **[INSERT IMAGE HERE: Screenshot of Read-Heavy Test Results]**
+<img width="1918" height="1021" alt="Image" src="https://github.com/user-attachments/assets/1e90ab24-4884-4a47-9f75-829bdf5aa2ef" />
 
 ---
 
