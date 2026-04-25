@@ -238,6 +238,8 @@ Used for:
 - User → RefreshTokens (One-to-Many)
 - User → ModerationActions (One-to-Many)
 
+<img width="988" height="1153" alt="Image" src="https://github.com/user-attachments/assets/b65f49f0-9b2d-45a5-be08-b2175bfff871" />
+
 ---
 
 ### Report Relationships
