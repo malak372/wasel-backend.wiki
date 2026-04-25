@@ -10,8 +10,7 @@ This test simulates realistic user behavior where 100% of users browse incidents
 **Key Features:**
 - **Probabilistic Logic:** Simulates real user decision-making.
 - **Think Time:** Added delays to mimic human interaction.
-
-> **[INSERT IMAGE HERE: Screenshot of Mixed-Load Test Results]**
+<img width="1648" height="975" alt="Image" src="https://github.com/user-attachments/assets/9c5581ab-a545-445e-84ed-ec814292afd7" />
 
 ---
 
