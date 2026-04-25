@@ -1,0 +1,62 @@
+# 📈 Performance & Load Testing with k6
+
+To ensure the "Wasel" system can handle high traffic and remain stable under stress, we conducted extensive performance testing using **k6**. This documentation covers five different testing scenarios designed to simulate real-world conditions.
+
+---
+
+## 1. Mixed-Load Scenario (Real-World Simulation)
+This test simulates realistic user behavior where 100% of users browse incidents, but only 20% proceed to submit a report.
+
+**Key Features:**
+- **Probabilistic Logic:** Simulates real user decision-making.
+- **Think Time:** Added delays to mimic human interaction.
+
+> **[INSERT IMAGE HERE: Screenshot of Mixed-Load Test Results]**
+
+---
+
+## 2. Read-Heavy Load Test
+Focuses on high-frequency data retrieval. We ramped up to **50 concurrent users** to verify database query performance and API response times.
+
+**Performance Goals (Thresholds):**
+- 95% of requests must complete within **500ms**.
+- Failure rate must be below **1%**.
+
+> **[INSERT IMAGE HERE: Screenshot of Read-Heavy Test Results]**
+
+---
+
+## 3. Write-Heavy Load Test
+Evaluates the server's ability to process a high volume of POST requests (report submissions) and database writes simultaneously.
+
+**Performance Goals (Thresholds):**
+- 95% of requests must complete within **1000ms**.
+- Failure rate must be below **5%**.
+
+> **[INSERT IMAGE HERE: Screenshot of Write-Heavy Test Results]**
+
+---
+
+## 4. Spike Test (Traffic Surges)
+Verifies system resilience during sudden, extreme increases in traffic (e.g., a sudden road closure or crisis). We surged to **100 concurrent users** in just 10 seconds.
+
+**Objective:** Observe how the system handles immediate stress and its recovery speed.
+
+> **[INSERT IMAGE HERE: Screenshot of Spike Test Results]**
+
+---
+
+## 5. Soak Test (Long-term Stability)
+Runs a consistent, moderate load over an extended period (**10 minutes**) to identify memory leaks or performance degradation over time.
+
+**Objective:** Ensure the system maintains a 200 OK status throughout persistent connections.
+
+![alt](url)
+
+---
+
+## 🛠️ How to Run These Tests
+Ensure k6 is installed on your machine, then run any script using the following command:
+
+```bash
+k6 run <script-name>.js
