@@ -1,24 +1,76 @@
-# API Endpoints
+# 🚀 Wasel API Documentation & Testing (Apidog)
 
-## Routes
-- GET /routes
-- POST /routes/estimate
+This document outlines the structure, endpoints, and testing procedures for the **Wasel Backend API**. We used **Apidog** to provide a professional interface for documenting and testing our RESTful services.
 
-## Incidents
-- GET /incidents
-- POST /incidents
-- PATCH /incidents/:id
+---
 
-## Alerts
-- GET /alerts
-- POST /alerts
+## 🔐 Environment & Authentication Management
+To ensure security and efficiency during testing, we implemented **Environment Variables** in Apidog:
 
-## Checkpoints
-- GET /checkpoints
+* **Automated Token Handling:** We used an Environment to store `accessToken` and `refreshToken` automatically after a successful login.
+* **Variable Injection:** Instead of hardcoding credentials, we use placeholders like `{{accessToken}}` in the Authorization headers for all protected routes.
+* **Global BaseURL:** The API Base URL is managed as a variable to allow seamless switching between Localhost and Production environments.
 
-## Citizen Reports
-- POST /citizen-reports
+---
 
-## Auth
-- POST /auth/login
-- POST /auth/register
+## 🛠️ Detailed API Endpoints
+
+### 1. 🛡️ Authentication & User Management (`Auth`)
+Handles user identity and secure session management.
+* **POST** `/api/v1/auth/register`: Create a new citizen or admin account.
+* **POST** `/api/v1/auth/login`: Authenticate users and return JWT tokens (Access/Refresh).
+* **Token Management:** Specialized endpoints to refresh expired sessions using `refreshToken`.
+* **Profile:** * **GET** `/api/v1/profile`: Retrieve the currently logged-in user's information.
+
+### 2. 🚨 Incidents Management
+The core module for managing road closures and events.
+* **GET** `/api/v1/incidents`: Fetch all active incidents with support for complex filtering.
+* **POST** `/api/v1/incidents`: Submit a new incident (Admin/Authorized only).
+* **PATCH** `/api/v1/incidents/:id`: Update details or status of an existing incident.
+* **Queries:** Specialized endpoints for advanced incident searching and statistical data.
+
+### 3. 🚧 Checkpoints
+Monitoring the status of gates and crossings.
+* **Public Access:**
+    * **GET** `/api/v1/checkpoints`: Retrieve all checkpoints.
+    * **GET** `/api/v1/checkpoints/:id`: Get detailed info for a specific location.
+* **Status Management:**
+    * **GET** `/api/v1/checkpoints/status-history`: View historical data of status changes.
+    * **PATCH** `/api/v1/checkpoints/status`: Update real-time status (Open, Closed, or Crowded).
+
+### 4. 📢 Citizen Reports
+Crowdsourced data from the community.
+* **POST** `/api/v1/reports`: Submit a new report from a citizen's location.
+    * **Body Description:** Requires `latitude`, `longitude`, `description`, and `categoryId`.
+* **Voting System:**
+    * **POST** `/api/v1/reports/vote`: Upvote or downvote reports to verify accuracy.
+
+
+### 5. 🔔 Alerts & Notifications System
+The Alerts module is designed to provide real-time updates and historical logs of important system notifications.
+
+* *GET* /api/v1/alerts: Retrieves a list of all system alerts. 
+    * *Filtering:* Supports filtering by alert type or priority level.
+* *GET* /api/v1/alerts/:id: Fetches detailed information about a specific alert.
+* *POST* /api/v1/alerts: Used by the system or administrators to trigger a new alert for users.
+* *Database Synchronization:* This module is directly linked to the alerts table in Supabase, ensuring that every notification is logged with a unique id and timestamp.
+
+
+---
+## 🧪 Request Body & Header Validation
+Every endpoint documented in our Wiki includes a strict definition of the *Request Body*:
+
+* *Header Configuration:* All protected endpoints (like posting a report or alert) automatically include:
+    * Content-Type: application/json
+    * Authorization: Bearer {{accessToken}}
+* *Body Schemas:* We defined exact JSON structures. For example, when creating a report, the API expects a verified JSON object containing geographic coordinates and a category ID to maintain data consistency in the database
+
+## 🧪 Testing and Validation
+For every request, we defined a clear **Request Body** and **Expected Response**:
+
+1.  **Schema Validation:** We documented every field (e.g., `latitude` as a Float) to ensure data integrity.
+2.  **Visual Debugging:** Using Apidog's "Request" tab, we can verify JSON payloads and headers before execution.
+3.  **Real-time Response:** We capture and document successful `200 OK` or `201 Created` responses to serve as a guide for frontend integration.
+
+---
+
