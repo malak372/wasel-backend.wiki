@@ -60,3 +60,6 @@ Ensure k6 is installed on your machine, then run any script using the following 
 
 ```bash
 k6 run <script-name>.js
+
+📊 Summary of Results
+Our testing confirmed that the "Wasel" backend remains responsive even under significant load, with our Rate Limiter effectively protecting the system from request flooding (HTTP 429).
