@@ -54,4 +54,8 @@ query {
     confidenceScore
     reportTime
   }
+
+🛠️ How to Test
+The GraphQL Playground is available at:
+http://localhost:3000/graphql
 }
