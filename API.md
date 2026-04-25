@@ -22,6 +22,8 @@ Handles user identity and secure session management.
 * **Token Management:** Specialized endpoints to refresh expired sessions using `refreshToken`.
 * **Profile:** * **GET** `/api/v1/profile`: Retrieve the currently logged-in user's information.
 
+<img width="808" height="613" alt="Image" src="https://github.com/user-attachments/assets/9dcb003a-54b6-42e7-affb-3f5b4d068f8c" />
+
 ### 2. 🚨 Incidents Management
 The core module for managing road closures and events.
 * **GET** `/api/v1/incidents`: Fetch all active incidents with support for complex filtering.
