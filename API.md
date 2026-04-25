@@ -47,6 +47,7 @@ Crowdsourced data from the community.
 * **Voting System:**
     * **POST** `/api/v1/reports/vote`: Upvote or downvote reports to verify accuracy.
 
+<img width="971" height="706" alt="Image" src="https://github.com/user-attachments/assets/0f0e76ec-9313-4ec1-90d2-5fc2fed54752" />
 
 ### 5. 🔔 Alerts & Notifications System
 The Alerts module is designed to provide real-time updates and historical logs of important system notifications.
