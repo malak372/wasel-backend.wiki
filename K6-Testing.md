@@ -41,7 +41,7 @@ Verifies system resilience during sudden, extreme increases in traffic (e.g., a 
 
 **Objective:** Observe how the system handles immediate stress and its recovery speed.
 
-> **[INSERT IMAGE HERE: Screenshot of Spike Test Results]**
+<img width="1428" height="947" alt="Image" src="https://github.com/user-attachments/assets/bde42a2d-9b8c-4ac5-bb9a-a3f6ded94ce9" />
 
 ---
 
