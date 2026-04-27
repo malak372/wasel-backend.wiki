@@ -252,7 +252,7 @@ Used for:
 - Incident → IncidentStatusHistory (One-to-Many)
 - Incident → Alerts (One-to-Many)
 
-<img width="988" height="1153" alt="Image" src="https://github.com/user-attachments/assets/b65f49f0-9b2d-45a5-be08-b2175bfff871" />
+<img width="870" height="758" alt="Image" src="https://github.com/user-attachments/assets/422c4077-2a7f-4930-96c9-0f77a79cc878" />
 ---
 
 ### Checkpoint Relationships
